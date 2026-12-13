@@ -2,7 +2,7 @@
 
 📍 Bordeaux, France
 
-### Développeur Fullstack spécialisé dans l'écosystème Javascript.
+### Développeur Fullstack
 
 Je construis des applications web de bout en bout, de la conception du backend et des bases de données jusqu'aux interfaces frontend, principalement avec Node.js et JavaScript.
 
