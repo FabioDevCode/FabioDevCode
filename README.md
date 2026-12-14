@@ -20,7 +20,6 @@ J'aime également explorer différents aspects transverses du développement log
 - **[github-stats](https://github.com/FabioDevCode/github-stats)** : Générateur de statistiques Github
 - **[LinkPost](https://github.com/FabioDevCode/LinkPost)** : Extension Chrome pour enrichir l'interface LinkedIn
 - **[Markkk](https://github.com/FabioDevCode/Markkk)** : Éditeur de markdown & convertisseur PDF
-- **[Slyhear](https://github.com/FabioDevCode/Slyhear)** : Application de streaming audio
 - **[Pokedex](https://fabiodevcode.github.io/Pokedex/)** : Pokedex de la première génération
 
 ## Mes statistiques Github
