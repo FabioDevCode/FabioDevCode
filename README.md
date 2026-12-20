@@ -15,6 +15,7 @@ J'aime également explorer différents aspects transverses du développement log
 
 ## Mes projets
 
+- **[slyhear](https://github.com/FabioDevCode/slyhear)** : Extension Chrome, Lecteur audio pour Youtube
 - **[hex-duel](https://github.com/FabioDevCode/hex-duel)** : Jeux vidéo en ligne
 - **[Puna](https://github.com/FabioDevCode/Puna)** : Application open source et self-hosted de centralisation de formulaires
 - **[github-stats](https://github.com/FabioDevCode/github-stats)** : Générateur de statistiques Github
