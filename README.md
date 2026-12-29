@@ -6,7 +6,7 @@
 
 Je construis des applications web de bout en bout, de la conception du backend et des bases de données jusqu'aux interfaces frontend, principalement avec Node.js et JavaScript.
 
-J'aime également explorer différents aspects transverses du développement logiciel, comme l'architecture, les processus de développement, l'automatisation, la CI/CD, la conteneurisation et le déploiement. Curieux de nature, j'explore aussi différents domaines, notamment le développement mobile et prochainement le jeu vidéo, afin d'élargir mes compétences.
+J'aime également explorer différents aspects transverses du développement logiciel, comme l'architecture, les processus de développement, l'automatisation, la CI/CD, la conteneurisation et le déploiement. Curieux de nature, j'explore aussi différents domaines, notamment le développement mobile, l'intelligence artificielle à travers divers projets et prochainement le jeu vidéo, afin d'élargir mes compétences.
 
 
 #### Side projects en cours
