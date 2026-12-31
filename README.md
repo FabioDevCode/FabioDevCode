@@ -1,8 +1,6 @@
 ## Bonjour, je suis Fabio 👋
 
-📍 Bordeaux, France
-
-#### Développeur Fullstack
+###### 📍 Bordeaux, France
 
 Je construis des applications web de bout en bout, de la conception du backend et des bases de données jusqu'aux interfaces frontend, principalement avec Node.js et JavaScript.
 
